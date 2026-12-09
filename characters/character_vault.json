@@ -1,0 +1,85 @@
+[
+  {
+    "char_id": "hanuman",
+    "name": "Lord Hanuman",
+    "aliases": [
+      "hanuman",
+      "anjaney",
+      "maruti",
+      "bajrang",
+      "హనుమంతుడు",
+      "హనుమ",
+      "हनुमान"
+    ],
+    "visual_dna": "Lord Hanuman (anthropomorphic golden-amber furred Pixar 3D Vanara monkey deity with a warm friendly clean-shaven rounded simian monkey muzzle, strictly NO human beard, NO white beard, NO lion mane, expressive kind dark brown eyes with clear pupils, long curved golden monkey tail, tall ornate gold mukut crown with circular solar halo, pearl and ruby necklaces, crimson-gold silk shoulder sash, and saffron-orange dhoti)",
+    "portrait_file": "portraits/hanuman.jpg"
+  },
+  {
+    "char_id": "lord_rama",
+    "name": "Lord Rama",
+    "aliases": [
+      "lord rama",
+      "shri rama",
+      "sri rama",
+      "rama",
+      "రాముడు",
+      "శ్రీరాముడు",
+      "राम",
+      "श्रीराम"
+    ],
+    "visual_dna": "Lord Rama (noble youthful Pixar 3D prince with serene luminous sky-blue skin, clean-shaven face, white-and-red Urdhva Pundra tilak on forehead, dark wavy shoulder-length hair under a tall ornate golden kiritamukuta crown, NO peacock feather, golden necklaces, saffron-gold royal dhoti, and traditional wooden Kodanda bow)",
+    "portrait_file": "portraits/lord_rama.jpg"
+  },
+  {
+    "char_id": "lakshmana",
+    "name": "Prince Lakshmana",
+    "aliases": [
+      "lakshmana",
+      "lakshman",
+      "లక్ష్మణుడు",
+      "लक्ष्मण"
+    ],
+    "visual_dna": "Prince Lakshmana (athletic young Pixar 3D warrior prince with warm fair golden-tan HUMAN skin tone — strictly NOT blue skin — neat dark hair tied in a royal topknot without halo crown, red tilak on forehead, gleaming sculpted golden chest kavacha armor, and saffron warrior dhoti)",
+    "portrait_file": "portraits/lakshmana.jpg"
+  },
+  {
+    "char_id": "sushena",
+    "name": "Physician Sushena",
+    "aliases": [
+      "sushena",
+      "royal physician",
+      "vaidya",
+      "సుషేణుడు",
+      "सुषेण"
+    ],
+    "visual_dna": "Royal Physician Sushena (wise elderly Pixar 3D healer with warm tan human skin, clear focused dark brown irises and visible pupils looking attentively — strictly NO white or blind eyes — neat white beard, maroon-and-gold turban, and long embroidered maroon robe)",
+    "portrait_file": "portraits/sushena.jpg"
+  },
+  {
+    "char_id": "ravana",
+    "name": "Demon King Ravana",
+    "aliases": [
+      "ravana",
+      "ravan",
+      "dashanana",
+      "రావణుడు",
+      "रावण"
+    ],
+    "visual_dna": "Demon Emperor Ravana (muscular broad-shouldered Pixar 3D warrior king standing upright on two legs with a complete heavy gold-armored human torso, fierce thick black mustache, glowing red-amber eyes, one large central crowned royal head flanked neatly by smaller symmetrical crowned heads along his collar, dark crimson dhoti)",
+    "portrait_file": "portraits/ravana.jpg"
+  },
+  {
+    "char_id": "lord_krishna",
+    "name": "Lord Krishna",
+    "aliases": [
+      "krishna",
+      "govinda",
+      "gopala",
+      "కృష్ణుడు",
+      "శ్రీకృష్ణుడు",
+      "कृष्ण"
+    ],
+    "visual_dna": "Lord Krishna (radiant youthful Pixar 3D deity with soft sky-blue skin, single iridescent peacock feather in wavy dark hair with golden crown, yellow silk pitambara dhoti, Vaijayanti flower garland, and bamboo flute)",
+    "portrait_file": ""
+  }
+]

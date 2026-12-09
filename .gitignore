@@ -1,0 +1,28 @@
+# Secrets & Local Credentials (NEVER commit)
+.env
+.env.*
+kaggle.json
+.kaggle/
+.streamlit/secrets.toml
+
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy Local Engines, Generated Projects & Video Exports
+ComfyUI/
+projects/
+exports/
+kaggle_cloud_studio/*.zip
+kaggle_cloud_studio/*.ipynb
+sanjeevani-hanuman/*.mp4
+sanjeevani-hanuman/*.m4a
+sanjeevani-hanuman/work/*.mp4
+sanjeevani-hanuman/work/*.zip
+*.log
+
+# Keep default royalty-free classical music bed & reference keyframes if tracked
+!sanjeevani-hanuman/work/indian_classical_divine_score.wav

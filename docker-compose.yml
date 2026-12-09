@@ -1,0 +1,21 @@
+services:
+  creator-studio:
+    build: .
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    environment:
+      - PORT=7860
+      - ALLOW_CLOUD_APIS=${ALLOW_CLOUD_APIS:-0}
+      - TEMP_CLEANUP_MAX_AGE_HOURS=${TEMP_CLEANUP_MAX_AGE_HOURS:-24}
+    volumes:
+      - ./projects:/app/projects
+      - ./exports:/app/exports
+      - ./characters:/app/characters
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:7860/health"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
